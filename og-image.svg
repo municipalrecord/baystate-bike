@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e2dfd4" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#f3f1eb"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Stylized Massachusetts corridors -->
+  <path d="M 650 135 L 820 175 L 980 150 L 1150 205" fill="none" stroke="#00a859" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 690 318 L 870 292 L 1030 318 L 1160 280" fill="none" stroke="#e89500" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 670 462 L 830 426 L 980 448 L 1140 408" fill="none" stroke="#e03131" stroke-width="12" stroke-dasharray="18 14" stroke-linecap="round"/>
+
+  <circle cx="820" cy="175" r="12" fill="#ffffff" stroke="#00a859" stroke-width="5"/>
+  <circle cx="1150" cy="205" r="12" fill="#ffffff" stroke="#00a859" stroke-width="5"/>
+  <circle cx="870" cy="292" r="12" fill="#ffffff" stroke="#e89500" stroke-width="5"/>
+  <circle cx="830" cy="426" r="12" fill="#ffffff" stroke="#e03131" stroke-width="5"/>
+
+  <!-- Brutal shadow + HUD Card -->
+  <rect x="66" y="66" width="594" height="518" rx="20" fill="#141414"/>
+  <rect x="56" y="56" width="594" height="518" rx="20" fill="#ffffff" stroke="#141414" stroke-width="5"/>
+
+  <!-- Brand Pill -->
+  <rect x="96" y="96" width="268" height="48" rx="10" fill="#141414"/>
+  <circle cx="122" cy="120" r="8" fill="#00a859"/>
+  <text x="142" y="128" fill="#ffffff" font-family="Menlo, Monaco, monospace" font-size="22" font-weight="700" letter-spacing="1">BAYSTATE.BIKE</text>
+
+  <!-- Title -->
+  <text x="96" y="226" fill="#141414" font-family="Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">Built, Funded,</text>
+  <text x="96" y="294" fill="#141414" font-family="Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">or Only Promised</text>
+
+  <!-- Subtitle -->
+  <text x="96" y="352" fill="#525654" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="500">Massachusetts bike lanes, rail trails,</text>
+  <text x="96" y="386" fill="#525654" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="500">and public records across all 351 towns.</text>
+
+  <!-- Bottom Telemetry Strip -->
+  <rect x="96" y="440" width="514" height="94" rx="14" fill="#141414"/>
+  <text x="126" y="472" fill="#98a39e" font-family="Menlo, Monaco, monospace" font-size="14" font-weight="700">TOWNS</text>
+  <text x="126" y="512" fill="#ffffff" font-family="Menlo, Monaco, monospace" font-size="30" font-weight="800">351</text>
+
+  <text x="266" y="472" fill="#98a39e" font-family="Menlo, Monaco, monospace" font-size="14" font-weight="700">STANDARD</text>
+  <text x="266" y="512" fill="#2ee58d" font-family="Menlo, Monaco, monospace" font-size="30" font-weight="800">687 mi</text>
+
+  <text x="444" y="472" fill="#98a39e" font-family="Menlo, Monaco, monospace" font-size="14" font-weight="700">STREETS</text>
+  <text x="444" y="512" fill="#f5b324" font-family="Menlo, Monaco, monospace" font-size="30" font-weight="800">3,949</text>
+</svg>
