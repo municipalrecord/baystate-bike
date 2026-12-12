@@ -30,7 +30,7 @@ a:[["children",{"s":{"n":"town","t":"d","k":"boston","s":["corridor"]},"h":39331
 1c:["$","meta","5",{"property":"og:description","content":"Draw One Shared-Use Bridge in Boston, MA: 1 facility record and 1 dated public proposal on baystate.bike."}]
 1d:["$","meta","6",{"property":"og:url","content":"https://baystate.bike/boston/draw-one-shared-use-bridge/"}]
 1e:["$","meta","7",{"property":"og:site_name","content":"baystate.bike"}]
-1f:["$","meta","8",{"property":"og:image","content":"https://baystate.bike/og-image.jpg?v=3"}]
+1f:["$","meta","8",{"property":"og:image","content":"https://baystate.bike/og-image.jpg?v=4"}]
 20:["$","meta","9",{"property":"og:image:width","content":"1200"}]
 21:["$","meta","10",{"property":"og:image:height","content":"630"}]
 22:["$","meta","11",{"property":"og:image:alt","content":"baystate.bike: Massachusetts bike lanes, rail trails, and town proposals across all 351 towns"}]
@@ -38,7 +38,7 @@ a:[["children",{"s":{"n":"town","t":"d","k":"boston","s":["corridor"]},"h":39331
 24:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
 25:["$","meta","14",{"name":"twitter:title","content":"Draw One Shared-Use Bridge, Boston · baystate.bike"}]
 26:["$","meta","15",{"name":"twitter:description","content":"Draw One Shared-Use Bridge in Boston, MA: 1 facility record and 1 dated public proposal on baystate.bike."}]
-27:["$","meta","16",{"name":"twitter:image","content":"https://baystate.bike/og-image.jpg?v=3"}]
+27:["$","meta","16",{"name":"twitter:image","content":"https://baystate.bike/og-image.jpg?v=4"}]
 28:["$","link","17",{"rel":"icon","href":"/icon.svg?icon.1kde3alv7pnln.svg","sizes":"any","type":"image/svg+xml"}]
 29:["$","$L2e","18",{}]
 9:300

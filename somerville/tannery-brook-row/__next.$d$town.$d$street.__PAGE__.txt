@@ -32,7 +32,7 @@ a:[["children",{"s":{"n":"town","t":"d","k":"somerville","s":["corridor"]},"h":3
 1e:["$","meta","5",{"property":"og:description","content":"Tannery Brook Row in Somerville, MA: 1 facility record and 2 dated public proposals on baystate.bike."}]
 1f:["$","meta","6",{"property":"og:url","content":"https://baystate.bike/somerville/tannery-brook-row/"}]
 20:["$","meta","7",{"property":"og:site_name","content":"baystate.bike"}]
-21:["$","meta","8",{"property":"og:image","content":"https://baystate.bike/og-image.jpg?v=3"}]
+21:["$","meta","8",{"property":"og:image","content":"https://baystate.bike/og-image.jpg?v=4"}]
 22:["$","meta","9",{"property":"og:image:width","content":"1200"}]
 23:["$","meta","10",{"property":"og:image:height","content":"630"}]
 24:["$","meta","11",{"property":"og:image:alt","content":"baystate.bike: Massachusetts bike lanes, rail trails, and town proposals across all 351 towns"}]
@@ -40,7 +40,7 @@ a:[["children",{"s":{"n":"town","t":"d","k":"somerville","s":["corridor"]},"h":3
 26:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
 27:["$","meta","14",{"name":"twitter:title","content":"Tannery Brook Row, Somerville · baystate.bike"}]
 28:["$","meta","15",{"name":"twitter:description","content":"Tannery Brook Row in Somerville, MA: 1 facility record and 2 dated public proposals on baystate.bike."}]
-29:["$","meta","16",{"name":"twitter:image","content":"https://baystate.bike/og-image.jpg?v=3"}]
+29:["$","meta","16",{"name":"twitter:image","content":"https://baystate.bike/og-image.jpg?v=4"}]
 2a:["$","link","17",{"rel":"icon","href":"/icon.svg?icon.1kde3alv7pnln.svg","sizes":"any","type":"image/svg+xml"}]
 2b:["$","$L30","18",{}]
 9:300
