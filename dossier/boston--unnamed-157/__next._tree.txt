@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/3fi8-glsn3ck-.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@400;600&display=swap","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"boston--unnamed-157","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"dossier","h":262240,"c":"$Q2"}]]
+0:{"b":"fHjWDetE272GQ2s8OXcqM","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

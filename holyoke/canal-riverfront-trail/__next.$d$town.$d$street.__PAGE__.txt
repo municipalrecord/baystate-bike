@@ -1,56 +1,30 @@
 1:"$Sreact.fragment"
-2:"static/chunks/500-4af1453abe7ff604.js"
-3:"static/chunks/app/%5Btown%5D/%5Bstreet%5D/page-31d858232a6063bd.js"
-4:I[8500,["500","$2","253","$3"],""]
-5:"static/chunks/app/layout-9772c3e112320a74.js"
-6:"AboutModalButton"
-7:I[8320,["500","$2","177","$5"],"$6"]
-8:I[7121,[],""]
-9:I[4581,[],""]
-18:"ViewportBoundary"
-19:I[484,[],"$18"]
-1a:"MetadataBoundary"
-1b:I[484,[],"$1a"]
-1c:"$Sreact.suspense"
-:HL["/_next/static/css/e84a2efad26127b0.css","style"]
-:HL["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Overpass+Mono:wght@500;700;800&family=Space+Grotesk:wght@600;700&display=swap","style"]
+2:"/_next/static/chunks/3m1ey3ae31zl2.js"
+3:"/_next/static/chunks/0jaefv6l8z-64.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+:HL["/_next/static/chunks/3fi8-glsn3ck-.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@400;600&display=swap","style"]
+8:X
 b:X
-e:X
-e:C
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto max-w-3xl space-y-5 px-4 py-6 sm:px-6","children":[["$","div",null,{"className":"space-y-2","children":["$L12","$L13","$L14"]}],"$L15"]}],null,"$L16"]}],"p":"$@17","v":null,"s":"$b"}}]]
-f:[["children",{"s":{"n":"street","t":"d","k":"canal-riverfront-trail","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
-c:[["children",{"s":{"n":"town","t":"d","k":"holyoke","s":["_not-found","_global-error","corridor","icon.svg"]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e84a2efad26127b0.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Overpass+Mono:wght@500;700;800&family=Space+Grotesk:wght@600;700&display=swap"}]]}],["$","body",null,{"className":"min-h-screen antialiased","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-[var(--ink)] focus:px-3 focus:py-2 focus:text-xs font-semibold focus:text-[var(--ground)]","children":"Skip to main content"}],["$","header",null,{"className":"sticky top-0 z-40 border-b-2 border-[var(--ink)] bg-[var(--panel)]/95 backdrop-blur-md px-4 py-2.5 sm:px-6","children":["$","div",null,{"className":"mx-auto flex max-w-[1600px] flex-wrap items-center justify-between gap-3","children":[["$","$L4",null,{"href":"/","className":"flex items-center gap-2.5 no-underline group","children":[["$","span",null,{"className":"inline-block h-2.5 w-2.5 rounded-full bg-[var(--standard)] ring-2 ring-[var(--ink)]"}],["$","span",null,{"className":"font-data text-sm font-extrabold tracking-tight uppercase text-[var(--ink)]","children":"baystate.bike"}],["$","span",null,{"className":"hidden rounded bg-[var(--ink)] px-1.5 py-0.5 font-data text-[10px] font-bold uppercase tracking-wider text-[var(--ground)] sm:inline-block","children":"351 towns"}]]}],["$","nav",null,{"aria-label":"Primary","className":"flex items-center gap-2 text-xs font-bold","children":[["$","$L4",null,{"href":"/","className":"rounded border border-transparent px-2.5 py-1 text-[var(--ink)] no-underline transition hover:border-[var(--ink)] hover:bg-[var(--ground)]","children":"Live Map"}],["$","$L4",null,{"href":"/corridor/boston-to-cape/","className":"rounded border border-[var(--ink)] bg-[var(--ground)] px-2.5 py-1 text-[var(--ink)] no-underline transition hover:bg-[var(--ink)] hover:text-[var(--ground)]","children":"Boston → Cape"}],["$","$L7",null,{}]]}]]}]}],["$","main",null,{"id":"main-content","className":"w-full","children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Canal-Riverfront Trail, Holyoke · baystate.bike"}],["$","meta","1",{"name":"description","content":"Canal-Riverfront Trail in Holyoke, MA: 0 facility records and 1 dated public proposal on baystate.bike."}],"$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$b"}},"u":"$@2f","b":"PArhYSMDBIWXlns3JtLRS"}
-30:I[484,[],"OutletBoundary"]
-32:I[6869,[],"IconMark"]
-12:["$","$L4",null,{"href":"/holyoke/","className":"inline-block text-sm font-semibold text-[var(--muted)] no-underline hover:text-[var(--ink)]","children":["‹ All ","Holyoke"," streets"]}]
-13:["$","h1",null,{"className":"text-2xl font-extrabold tracking-tight","children":["Canal-Riverfront Trail",", ","Holyoke"]}]
-14:["$","p",null,{"className":"font-data text-xs text-[var(--muted)]","children":[0," ","cards"," · 1 dated proposal rows"," · map data as of"," ","October 11, 2026"]}]
-15:["$","div",null,{"className":"space-y-4","children":[]}]
-16:["$","$L30",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
-1d:["$","meta","2",{"name":"robots","content":"index, follow"}]
-1e:["$","link","3",{"rel":"canonical","href":"https://baystate.bike/holyoke/canal-riverfront-trail/"}]
-1f:["$","meta","4",{"property":"og:title","content":"Canal-Riverfront Trail, Holyoke · baystate.bike"}]
-20:["$","meta","5",{"property":"og:description","content":"Canal-Riverfront Trail in Holyoke, MA: 0 facility records and 1 dated public proposal on baystate.bike."}]
-21:["$","meta","6",{"property":"og:url","content":"https://baystate.bike/holyoke/canal-riverfront-trail/"}]
-22:["$","meta","7",{"property":"og:site_name","content":"baystate.bike"}]
-23:["$","meta","8",{"property":"og:image","content":"https://baystate.bike/og-image.jpg?v=3"}]
-24:["$","meta","9",{"property":"og:image:width","content":"1200"}]
-25:["$","meta","10",{"property":"og:image:height","content":"630"}]
-26:["$","meta","11",{"property":"og:image:alt","content":"baystate.bike: Massachusetts bike lanes, rail trails, and town proposals across all 351 towns"}]
-27:["$","meta","12",{"property":"og:type","content":"website"}]
-28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-29:["$","meta","14",{"name":"twitter:title","content":"Canal-Riverfront Trail, Holyoke · baystate.bike"}]
-2a:["$","meta","15",{"name":"twitter:description","content":"Canal-Riverfront Trail in Holyoke, MA: 0 facility records and 1 dated public proposal on baystate.bike."}]
-2b:["$","meta","16",{"name":"twitter:image","content":"https://baystate.bike/og-image.jpg?v=3"}]
-2c:["$","link","17",{"rel":"icon","href":"/icon.svg?6444441aeb58756e","type":"image/svg+xml","sizes":"any"}]
-2d:["$","$L32","18",{}]
-b:300
-31:null
-2f:true
 b:C
-10:"$undefined"
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto max-w-4xl space-y-5","children":[["$","div",null,{"className":"space-y-2","children":[["$","$L4",null,{"href":"/holyoke/","className":"inline-block text-sm font-semibold text-[var(--muted)] no-underline hover:text-[var(--ink)]","children":["‹ All ","Holyoke"," streets"]}],[["$","h1",null,{"className":"text-2xl font-extrabold tracking-tight","children":["Canal-Riverfront Trail",", ","Holyoke"]}],["$","p",null,{"className":"font-data text-xs text-[var(--muted)]","children":[0," ","cards"," · 1 dated proposal rows"," · map data as of"," ","October 11, 2026"]}]]]}],null,null]}],[["$","script","script-0",{"src":"/_next/static/chunks/0jaefv6l8z-64.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
+c:[["children",{"s":{"n":"street","t":"d","k":"canal-riverfront-trail","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":{"n":"town","t":"d","k":"holyoke","s":["corridor","dossier","dossiers","program"]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3fi8-glsn3ck-.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3m1ey3ae31zl2.js","async":true}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@400;600&display=swap"}]]}],["$","body",null,{"className":"min-h-screen antialiased","children":[["$","header",null,{"className":"border-b border-[var(--rule)] px-4 py-3 sm:px-6","children":["$","div",null,{"className":"mx-auto flex max-w-6xl flex-wrap items-baseline justify-between gap-3","children":[["$","$L4",null,{"href":"/","className":"text-lg font-extrabold tracking-tight no-underline","children":"Built, Funded, or Only Proposed"}],["$","nav",null,{"aria-label":"Primary","className":"flex items-center gap-4 text-xs font-semibold","children":[["$","$L4",null,{"href":"/","className":"text-[var(--muted)] no-underline hover:text-[var(--ink)] hover:underline","children":"Map & towns"}],["$","$L4",null,{"href":"/dossiers/","className":"text-[var(--muted)] no-underline hover:text-[var(--ink)] hover:underline","children":"Wikipedia dossiers"}],["$","$L4",null,{"href":"/corridor/boston-to-cape/","className":"text-[var(--muted)] no-underline hover:text-[var(--ink)] hover:underline","children":"Boston to Cape ride"}]]}]]}]}],["$","main",null,{"className":"mx-auto max-w-6xl px-4 py-6 sm:px-6","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Canal-Riverfront Trail, Holyoke · Built, Funded, or Only Proposed"}],["$","meta","1",{"name":"description","content":"Massachusetts bike facilities and proposal log by street"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$8"}},"u":"$@18","b":"fHjWDetE272GQ2s8OXcqM"}
+11:null
+8:300
+18:true
+8:C
 d:"$undefined"
 a:"$undefined"
-2e:"$undefined"
+7:"$undefined"
 17:"$undefined"
+12:"$undefined"

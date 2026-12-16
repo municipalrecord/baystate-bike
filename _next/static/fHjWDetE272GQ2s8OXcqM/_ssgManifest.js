@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F[town]","\u002F[town]\u002F[street]","\u002Fcorridor\u002F[slug]","\u002Fdossier\u002F[id]","\u002Fprogram\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
