@@ -3,4 +3,4 @@
 :HL["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Overpass+Mono:wght@500;700;800&family=Space+Grotesk:wght@600;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"town","t":"d","k":"dennis","s":["_not-found","_global-error","chains","icon.svg"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"09PjVVw1gEzUczpuhYzJ_","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"45-nUUSVU91-tc5oDuvdj","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
