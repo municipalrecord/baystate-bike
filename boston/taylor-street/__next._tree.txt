@@ -1,6 +1,6 @@
-:HL["/_next/static/css/c479f489748a8de4.css","style"]
+:HL["/_next/static/css/6eeee1ca9949aba9.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Overpass+Mono:wght@500;700;800&family=Space+Grotesk:wght@600;700&display=swap","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"street","t":"d","k":"taylor-street","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"town","t":"d","k":"boston","s":["_not-found","_global-error","chains","icon.svg"]},"h":393312,"c":"$Q2"}]]
-0:{"b":"45-nUUSVU91-tc5oDuvdj","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"-Me7GB6KiGJDehDvmQRSt","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
